@@ -1,1 +1,1 @@
-Secure webhook payloads with a secret
+Secure webhook payloads with a secret provided
